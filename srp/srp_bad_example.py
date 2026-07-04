@@ -1,7 +1,7 @@
 class TaskHandler:
 
-    def connect_api(self):
-        pass
+    # def connect_api(self):
+    #     pass
 
     def create_task(self):
         pass
